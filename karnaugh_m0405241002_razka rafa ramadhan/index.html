@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Razka Rafa Ramadhan — Portfolio</title>
+  <meta name="description" content="Portfolio Razka Rafa Ramadhan — Artificial Intelligence, IPB University" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Razka Rafa Ramadhan</a>
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="controls">
+        <button id="themeToggle" class="btn-icon" aria-label="Toggle theme">🌙</button>
+        <button id="menuToggle" class="btn-icon mobile-only" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  <p>Email: <a href="mailto:razkarafar@email.com">razkarafar@email.com</a></p>
+</header>
+
+  <main>
+    <section id="home" class="hero section-hero reveal">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1>Hi, I'm <span class="accent">Razka Rafa Ramadhan</span></h1>
+          <p class="subtitle">Mahasiswa — Artificial Intelligence, <strong>IPB University</strong><br>M0405241002 / Proxy Karnaugh</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#projects">Lihat Proyek</a>
+            <a class="btn btn-outline" href="#contact">Hubungi</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <div class="avatar" aria-hidden="true">
+            
+
+<img src="images/profile.jpg" 
+     alt="Foto Profil" 
+     width="120" height="120" 
+     style="border-radius: 18px; object-fit: cover;">
+
+          </div>
+          <div class="info">
+            <div><strong>Email :</strong><span>razkarafa@apps.ipb.ac.id</span></div>
+            <div><strong>Lokasi :</strong><span>Bogor, Indonesia</span></div>
+            <div><strong>Fokus :</strong><span>Machine Learning</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <div class="container">
+        <h2>About</h2>
+        <p>Saya mahasiswa IPB University program Artificial Intelligence. Saya tertarik menggabungkan desain yang intuitif dengan solusi ML praktis untuk produk yang berguna.</p>
+        <div class="cards-grid">
+          <div class="mini-card">Leadership</div>
+          <div class="mini-card">Prototyping</div>
+          <div class="mini-card">Research</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt reveal">
+      <div class="container">
+        <h2>Project / Pendidikan</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>SMA Nusantara PLUS</h3>
+            <p>Anggota OSIS.</p>
+            <div class="tags"><span>Teamwork</span><span>Skill</span></div>
+          </article>
+
+          <article class="project-card">
+            <h3>Attendance CV</h3>
+            <p>Prototipe absensi berbasis visi komputer (OpenCV + Flask).</p>
+            <div class="tags"><span>Python</span><span>CV</span></div>
+          </article>
+
+          <article class="project-card">
+            <h3>Membuat Project Python Sederhana</h3>
+            <p>Membuat Kalkulator Sederhana Menggunakan Python, mathPy.</p>
+            <div class="tags"><span>Phyton</span><span>Education</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skill-grid">
+          <div class="skill">
+            <div class="skill-name">Machine Learning</div>
+            <div class="meter"><span style="width:50%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-name">Frontend</div>
+            <div class="meter"><span style="width:12%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-name">Design & Research</div>
+            <div class="meter"><span style="width:4%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-name">Tools</div>
+            <div class="meter"><span style="width:32%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt reveal">
+      <div class="container">
+        <h2>Contact</h2>
+        <form id="contactForm" class="contact-form" onsubmit="return false;">
+          <div class="fields">
+            <input id="name" placeholder="Nama" required>
+            <input id="email" type="email" placeholder="Email" required>
+          </div>
+          <textarea id="message" rows="5" placeholder="Pesan..."></textarea>
+          <div class="form-row">
+            <button class="btn btn-primary" id="sendBtn">Kirim</button>
+            <div id="formNotice" class="muted"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Razka Rafa Ramadhan — Artificial Intelligence, IPB University</small>
+    </div>
+  </footer>
+
+  <div id="mobileMenu" class="mobile-drawer" aria-hidden="true">
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="closeMobile" class="btn-ghost">Close</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
